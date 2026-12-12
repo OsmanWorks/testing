@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pakistan Salary &amp; Income Tax Calculator 2026-27 | Usman Khan</title>
+<meta name="description" content="Pakistan salary and income tax calculator for tax year 2027 (FY 2026-27): salaried and business slabs, gross-to-net, net-to-gross, take-home per month, raise comparison and printable payslip PDF.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:type" content="website"><meta property="og:title" content="Pakistan Salary & Tax Calculator 2026-27">
+<meta property="og:description" content="Gross to net, net to gross, slab breakdown, raise comparison and payslip PDF.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/o.css">
+<link rel="stylesheet" href="salary.css">
+</head>
+<body data-title="Salary Calculator" style="--pa:#3ddc97">
+<header id="o-top"></header>
+<main id="main" class="o-w">
+  <section class="o-hero">
+    <span class="o-k">Pakistan &middot; Tax year <span id="tyLbl">2027</span></span>
+    <h1 class="o-h1">Salary <em>&amp;</em> tax calculator</h1>
+    <p class="o-lead">Tankhwah se kitna tax kat-ta hai aur ghar kitna aata hai? Salaried ya business, gross se net ya net se gross.</p>
+  </section>
+
+  <div id="loadErr" class="o-note" hidden>Tax data could not load (tax-config.json). Open this page through a web server, not as a local file.</div>
+
+  <div class="sl-grid">
+    <form class="o-card sl-form" id="f" autocomplete="off" aria-label="Calculator inputs">
+      <div class="o-tabs" role="tablist" aria-label="Income type" id="typeTabs">
+        <button type="button" role="tab" aria-selected="true" data-v="salaried">Salaried</button>
+        <button type="button" role="tab" aria-selected="false" data-v="nonSalaried">Business / AOP</button>
+      </div>
+      <div class="o-grid o-g2 keep" style="margin-top:16px">
+        <div class="o-tabs" role="tablist" aria-label="Mode" id="modeTabs"><button type="button" role="tab" aria-selected="true" data-v="g2n">Gross &rarr; Net</button><button type="button" role="tab" aria-selected="false" data-v="n2g">Net &rarr; Gross</button></div>
+        <div class="o-tabs" role="tablist" aria-label="Period" id="perTabs" style="justify-self:end"><button type="button" role="tab" aria-selected="true" data-v="m">Monthly</button><button type="button" role="tab" aria-selected="false" data-v="y">Yearly</button></div>
+      </div>
+      <label class="o-field" style="margin-top:18px"><span class="o-lb" id="amtLbl">Monthly gross salary (Rs)</span><input class="o-in sl-big" id="amt" inputmode="numeric" value="250,000" aria-describedby="amtHint"></label>
+      <div id="amtHint" class="sl-hint"></div>
+      <details class="sl-more" open>
+        <summary>Allowances, bonus and deductions</summary>
+        <div class="o-grid o-g2 keep" style="margin-top:14px">
+          <label class="o-field"><span class="o-lb" id="alLbl">Taxable allowances / month</span><input class="o-in" id="allow" inputmode="numeric" value="0"></label>
+          <label class="o-field"><span class="o-lb">Yearly bonus (Rs)</span><input class="o-in" id="bonus" inputmode="numeric" value="0"></label>
+          <label class="o-field"><span class="o-lb">Provident fund (% of salary)</span><input class="o-in" id="pf" inputmode="decimal" value="0"></label>
+          <label class="o-field"><span class="o-lb" id="eoLbl">EOBI (employee) / month</span><input class="o-in" id="eobi" inputmode="numeric" value="0"></label>
+          <label class="o-field"><span class="o-lb" id="odLbl">Other deductions / month</span><input class="o-in" id="other" inputmode="numeric" value="0"></label>
+          <label class="o-field"><span class="o-lb">Tax-deductible amount / year</span><input class="o-in" id="dedct" inputmode="numeric" value="0"></label>
+        </div>
+        <div class="sl-hint">Provident fund, EOBI and other deductions reduce your take-home but are <b>not</b> subtracted before tax here. "Tax-deductible amount" is for things that legally reduce taxable income (for example an allowed donation); enter only what you are sure applies.</div>
+        <label class="sl-chk" id="proRow" hidden><input type="checkbox" id="pro"> Professional firm that cannot legally incorporate (top rate 40%)</label>
+      </details>
+    </form>
+
+    <section class="o-card sl-out" aria-live="polite" aria-label="Result">
+      <span class="o-lb">Take-home per month</span>
+      <div class="sl-take o-num" id="takeM">Rs 0</div>
+      <div class="sl-sub"><span id="takeY"></span></div>
+      <div class="sl-stack" id="stack" role="img" aria-label="Split of income into take-home, tax and deductions"></div>
+      <div class="sl-leg" id="leg"></div>
+      <div class="o-grid o-g2 keep" style="margin-top:18px">
+        <div class="sl-m"><span class="o-lb">Tax per month</span><b class="o-num" id="taxM">-</b></div>
+        <div class="sl-m"><span class="o-lb">Tax per year</span><b class="o-num" id="taxY">-</b></div>
+        <div class="sl-m"><span class="o-lb">Effective rate</span><b class="o-num" id="eff">-</b></div>
+        <div class="sl-m"><span class="o-lb">Marginal rate</span><b class="o-num" id="marg">-</b></div>
+      </div>
+      <div id="solved" class="sl-hint" style="margin-top:12px"></div>
+      <div class="o-chips" style="margin-top:18px"><button class="o-btn fill sm" id="pdf" type="button">Download payslip PDF</button><button class="o-btn sm" id="print" type="button">Print</button><button class="o-btn sm" id="cp" type="button">Copy summary</button></div>
+    </section>
+  </div>
+
+  <section class="o-sec"><h2 class="o-h2">Slab-by-slab <em>breakdown</em></h2>
+    <div class="o-tbl-w"><table class="o-tbl"><thead><tr><th>Slab (yearly income)</th><th class="r">Rate</th><th class="r">Income in slab</th><th class="r">Tax in slab</th></tr></thead><tbody id="slabBody"></tbody><tfoot id="slabFoot"></tfoot></table></div>
+    <div class="o-grid o-g2" style="margin-top:14px">
+      <div class="o-card"><h3 class="o-h3">Where your salary goes</h3><canvas id="curve" width="640" height="300" role="img" aria-label="Effective tax rate by yearly income, with your position marked"></canvas><p class="sl-hint">Line: effective tax rate at each yearly income. Dot: you.</p></div>
+      <div class="o-card"><h3 class="o-h3">What if I get a raise?</h3>
+        <div class="o-grid o-g2 keep" style="margin-top:12px"><label class="o-field"><span class="o-lb">Raise (%)</span><input class="o-in" id="raise" inputmode="decimal" value="10"></label><label class="o-field"><span class="o-lb">or new gross / month</span><input class="o-in" id="newG" inputmode="numeric" placeholder="optional"></label></div>
+        <div id="raiseOut" class="sl-raise"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="o-sec">
+    <div class="o-note" id="disc"></div>
+    <div class="o-src"><b>Sources &middot; Last updated <span id="upd"></span></b><ul id="srcList"></ul><p style="margin-top:8px">To change slabs next budget, edit only <code>others/salary/tax-config.json</code>. Details are in <code>others/README.md</code>.</p></div>
+  </section>
+</main>
+<footer id="o-foot"></footer>
+<script src="../assets/o.js" data-root="../../"></script>
+<script src="salary.js"></script>
+</body>
+</html>

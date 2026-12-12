@@ -1,0 +1,26 @@
+.gm-page{padding-top:14px}
+.gm-wrap{display:flex;justify-content:center}
+.gm-stage{position:relative;width:min(100%,calc((100svh - 150px) * .5625),440px);aspect-ratio:9/16;max-height:calc(100svh - 150px);min-height:420px;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:#150d1f;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+@media(max-width:520px){.gm-stage{border-radius:18px;width:100%;max-height:none;aspect-ratio:auto;height:calc(100svh - 130px);min-height:480px}}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gm-hud{position:absolute;top:10px;right:10px;display:flex;gap:8px;z-index:3}
+.gm-hud .o-ico{background:rgba(10,10,11,.55);backdrop-filter:blur(8px)}
+.gm-ov{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:18px;background:rgba(10,8,16,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.gm-ov[hidden]{display:none}
+.gm-panel{width:100%;max-width:340px;text-align:center;display:grid;gap:14px;justify-items:center}
+.gm-title{font:900 clamp(2.4rem,11vw,3.6rem)/.88 var(--font);text-transform:uppercase;letter-spacing:-.05em}
+.gm-title em{display:block;font:italic 400 1.15em/.9 var(--serif);text-transform:none;color:var(--pa);letter-spacing:-.01em}
+.gm-panel p{color:var(--mute);font-size:.95rem}
+.gm-play{min-width:200px;min-height:56px}
+.gm-how{list-style:none;font-size:.78rem;color:var(--mute);display:grid;gap:4px}
+.gm-how b{color:var(--fg)}
+.gm-best{font-size:.85rem;color:var(--mute)}.gm-best b{color:var(--pa);font-size:1.1rem}
+.gm-score{font:900 clamp(4rem,18vw,6rem)/.9 var(--font);letter-spacing:-.06em;color:var(--pa)}
+.gm-stats{display:flex;gap:16px;font-size:.8rem;color:var(--mute);flex-wrap:wrap;justify-content:center}.gm-stats b{color:var(--fg);font-size:1.05rem}
+.gm-name{display:flex;gap:8px;width:100%}.gm-name .o-in{min-height:40px}
+.gm-lb{list-style:none;counter-reset:n;width:100%;max-height:300px;overflow:auto;text-align:left}
+.gm-lb li{counter-increment:n;display:flex;gap:10px;justify-content:space-between;padding:9px 4px;border-bottom:1px solid var(--line);font-size:.92rem}
+.gm-lb li:before{content:counter(n);width:22px;color:var(--pa);font-weight:800}
+.gm-lb li span{flex:1}.gm-lb li b{font-variant-numeric:tabular-nums}
+.gm-note{font-size:.84rem;color:var(--mute)}
+.gm-below{margin-top:28px}

@@ -1,0 +1,43 @@
+{
+  "_help": "EDIT THIS FILE ONLY when the budget changes. Each slab: from (exclusive lower bound, PKR/year), to (inclusive upper bound, null = no limit), fixed (tax on income up to 'from'), rate (marginal rate on the part above 'from'). Slabs must be in ascending order. Dates use YYYY-MM-DD.",
+  "taxYear": "2027",
+  "financialYear": "2026-27",
+  "effectiveFrom": "2026-07-01",
+  "lastUpdated": "2026-12-12",
+  "currency": "PKR",
+  "salaried": {
+    "label": "Salaried individual (salary is more than 75% of total income)",
+    "slabs": [
+      { "from": 0,       "to": 600000,  "fixed": 0,       "rate": 0 },
+      { "from": 600000,  "to": 1200000, "fixed": 0,       "rate": 0.01 },
+      { "from": 1200000, "to": 2200000, "fixed": 6000,    "rate": 0.11 },
+      { "from": 2200000, "to": 3200000, "fixed": 116000,  "rate": 0.20 },
+      { "from": 3200000, "to": 4100000, "fixed": 316000,  "rate": 0.25 },
+      { "from": 4100000, "to": 5600000, "fixed": 541000,  "rate": 0.29 },
+      { "from": 5600000, "to": 7000000, "fixed": 976000,  "rate": 0.32 },
+      { "from": 7000000, "to": null,    "fixed": 1424000, "rate": 0.35 }
+    ],
+    "surcharge": { "enabled": false, "threshold": 0, "rate": 0, "note": "Surcharge on salary income above Rs 10 million was abolished by the Finance Act 2026 (PwC Tax Summaries, reviewed 24 Aug 2026)." }
+  },
+  "nonSalaried": {
+    "label": "Business individual / Association of Persons (AOP)",
+    "slabs": [
+      { "from": 0,       "to": 600000,  "fixed": 0,       "rate": 0 },
+      { "from": 600000,  "to": 1200000, "fixed": 0,       "rate": 0.15 },
+      { "from": 1200000, "to": 1600000, "fixed": 90000,   "rate": 0.20 },
+      { "from": 1600000, "to": 3200000, "fixed": 170000,  "rate": 0.30 },
+      { "from": 3200000, "to": 5600000, "fixed": 650000,  "rate": 0.40 },
+      { "from": 5600000, "to": null,    "fixed": 1610000, "rate": 0.45 }
+    ],
+    "surcharge": { "enabled": true, "threshold": 10000000, "rate": 0.10, "verified": false, "note": "PwC says the surcharge continues for non-salaried individuals and AOPs, but the threshold (Rs 10 million) and rate (10% of tax) here are carried over from the previous year and NOT confirmed for 2026-27. Check the Finance Act 2026 text." },
+    "professionalFirmTopRate": 0.40
+  },
+  "eobi": { "employeeMonthlyDefault": 400, "verified": false, "note": "EOBI employee share is 1% of the minimum wage (Rs 40,000 in the 2025-26 budget gives Rs 400). The 2026-27 minimum wage / EOBI figure was NOT verified; edit the amount in the form." },
+  "sources": [
+    { "title": "FBR: Finance Bill 2026 / Budget 2026-27 documents", "url": "https://fbr.gov.pk/Budget2026-27/SalientFeatures/Salient-Feature.pdf" },
+    { "title": "Pkrevenue: FBR issues salary tax rates for Tax Year 2027", "url": "https://pkrevenue.com/fbr-issues-salary-tax-rates-for-tax-year-2027/" },
+    { "title": "Pkrevenue: FBR notifies tax rates for business individuals and AOPs, Tax Year 2027", "url": "https://pkrevenue.com/fbr-notifies-tax-rates-for-business-individuals-aops-for-tax-year-2027/" },
+    { "title": "PwC Tax Summaries: Pakistan individual taxes", "url": "https://taxsummaries.pwc.com/pakistan/individual" },
+    { "title": "KPMG: A Brief of Finance Act 2026", "url": "https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/07/A%20Brief%20of%20Finance%20Act%202026.pdf.coredownload.inline.pdf" }
+  ]
+}

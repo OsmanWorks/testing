@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini Tools Hub: Audio Enhancer, Background Remover, PDF, QR | Usman Khan</title>
+<meta name="description" content="Free browser tools that never upload your files: audio enhancer, AI background remover, image compressor, PDF merge and split, image to PDF, video to GIF, QR code, color palette, password generator, JSON formatter and word counter.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:type" content="website"><meta property="og:title" content="Mini Tools Hub: private, in-browser tools">
+<meta property="og:description" content="Audio enhancer, background remover, PDF tools, video to GIF and more. Files never leave your device.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/o.css">
+<link rel="stylesheet" href="tools.css">
+</head>
+<body data-title="Mini Tools" style="--pa:#ff6bd6">
+<header id="o-top"></header>
+<main id="main" class="o-w">
+  <section class="o-hero">
+    <span class="o-k">Private &middot; In your browser</span>
+    <h1 class="o-h1">Mini <em>tools</em> hub</h1>
+    <p class="o-lead">Eleven tools, zero uploads. Your files are processed on your own device, so photos, voice notes and PDFs stay private. Drag, drop, download.</p>
+  </section>
+
+  <nav class="mt-pick" id="pick" aria-label="Choose a tool"></nav>
+  <noscript><div class="o-note">These tools need JavaScript.</div></noscript>
+  <section id="panels" class="mt-panels" aria-live="polite"></section>
+
+  <section class="o-sec o-note info"><b>Privacy:</b> nothing you add is sent to a server. Some tools download a library or AI model the first time you use them (PDF: pdf-lib, QR: qrcode-generator, GIF: gifenc, MP3: lamejs, background remover: the IMG.LY model, about 40 MB, cached afterwards). Those downloads come from public CDNs (jsDelivr, IMG.LY) and need internet once; your files are never part of those requests.
+  <div class="o-src" style="border:0;padding:0;margin-top:8px">Libraries: <a href="https://github.com/Hopding/pdf-lib" target="_blank" rel="noopener">pdf-lib</a> (MIT) &middot; <a href="https://github.com/kazuhikoarase/qrcode-generator" target="_blank" rel="noopener">qrcode-generator</a> (MIT) &middot; <a href="https://github.com/mattdesl/gifenc" target="_blank" rel="noopener">gifenc</a> (MIT) &middot; <a href="https://github.com/zhuker/lamejs" target="_blank" rel="noopener">lamejs</a> (LGPL) &middot; <a href="https://github.com/imgly/background-removal-js" target="_blank" rel="noopener">@imgly/background-removal</a> (AGPL-3.0, runs ONNX models in your browser).</div></section>
+</main>
+<footer id="o-foot"></footer>
+<script src="../assets/o.js" data-root="../../"></script>
+<script src="js/core.js"></script>
+<script src="js/t-audio.js"></script>
+<script src="js/t-bg.js"></script>
+<script src="js/t-image.js"></script>
+<script src="js/t-pdf.js"></script>
+<script src="js/t-gif.js"></script>
+<script src="js/t-small.js"></script>
+<script>MT.boot();</script>
+</body>
+</html>

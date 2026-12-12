@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work | Usman Khan, Video Editor</title>
+<meta name="description" content="Reels, YouTube videos, podcasts, live streams and before/after edits by Usman Khan.">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://i.ytimg.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="nav.css?v=9">
+<link rel="stylesheet" href="ui.css?v=9">
+</head>
+<body class="dk">
+<header id="u-header"></header>
+
+<section class="ph" data-theme="dark">
+  <div class="ph-glow" aria-hidden="true"></div>
+  <div class="w">
+    <div class="ph-top"><span class="lab">Portfolio</span><span class="hero-meta" id="stats"></span></div>
+    <h1 class="ph-title" data-split="load" data-chars>All <em class="it">work</em><sup id="total">38</sup></h1>
+    <div class="ph-foot">
+      <p class="ph-lead rv">Reels, YouTube, podcasts and live streams. Tap any video to watch it with sound.</p>
+      <div class="hero-ctas"><a class="u-btn fill mag rv d1" href="showcase.html"><i class="fas fa-display"></i> Showcase &middot; 143 shorts</a><a class="u-btn mag rv d2" href="index.html#showreel"><i class="fas fa-play"></i> Showreel</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="w" id="work" data-theme="dark" data-group style="padding-bottom:clamp(70px,9vw,130px)">
+  <div class="fbar"><div class="chips" id="chips" role="tablist" aria-label="Filter work"><span class="chip-ind" id="ind"></span></div></div>
+  <div id="groups"></div>
+</section>
+
+<footer id="u-footer"></footer>
+<script src="ui.js?v=11"></script>
+<script>
+(function(){
+  var UK=window.UK,d=document,w=window;
+  var reels=['3FbkOBSQ04U','1JuvJciRL7s','zlAk38BojmE','Xi2efytty1c','EEGnN6Opm2g','zf-r6htzKQQ','PgtPfu8rO_E','XUUowKb5rLU','LCr5xcjSRwM','B8M517BWOtM','AROyCh47oJo','6AkFxbmGFRA','-mfDTvghAwI','79zjhKjthT0','CZN05PtiZWY','rno3jDj47Pw','6evkNsn9Ldg','8Oxg-ytQJn8','_uZjal23U5A','3924czockq8','a8Ld9afrdXU','wpA9B2dU85k','qvABBZOzxIA','ahxMFjt9bKk','PxtZWx0hAaI','jTZZndniYVc'];
+  var pods=[['fk2A5N-7sVI',"Namrita's MDCAT Success Journey"],['uxap-3XFi0c',"Hitesh's Journey From Umerkot"],['VCZHvuSq56g',"Topper's Talk: IBA, MDCAT & NUST"],['iVG3ElK3gKA','MDCAT 2025 Final Month Strategy'],['zmxoedfCv-4','Why Choose Chaajao for XI–XII Prep'],['bttpT1ugQDk','Small Towns to MDCAT Success']];
+  var longs=[['jL-qLryhBs0','Long-form edit 01'],['Dz7SG_VWSd8','Long-form edit 02']];
+  var lives=[['HITMV_OWkEM','Live stream 01'],['AYdTJijMhPQ','Live stream 02']];
+  var pad=function(n){return (n<10?'0':'')+n};
+  var thumb=function(id){return 'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg'};
+  var esc=function(s){return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')};
+
+  function card(id,name,tag,v,i){
+    return '<button class="item '+(v?'v':'h')+' rv" style="--d:'+((i%5)*.06).toFixed(2)+'s" type="button" data-yt="'+id+'"'+(v?' data-v="1"':'')+' data-title="'+esc(name)+'" data-prev="'+id+'" aria-label="Play '+esc(name)+'">'+
+      '<img src="'+thumb(id)+'" alt="" loading="lazy"><span class="vhost"'+(v?' data-ar="v"':'')+'></span>'+
+      '<span class="pl"><i class="fas fa-play"></i></span><span class="meta"><em>'+tag+'</em><b>'+esc(name)+'</b></span></button>';
+  }
+  var groups=[
+    {k:'reels',t:'Reels',it:'short form',n:reels.length,cls:'g-reels',html:function(all){return reels.slice(0,all?10:99).map(function(id,i){return card(id,'Reel '+pad(i+1),'Reel',1,i)}).join('')}},
+    {k:'podcast',t:'Podcasts',it:'& clips',n:pods.length,cls:'g-wide',html:function(){return pods.map(function(p,i){return card(p[0],p[1],'Podcast',0,i)}).join('')}},
+    {k:'long',t:'YouTube',it:'long form',n:longs.length,cls:'g-big',html:function(){return longs.map(function(p,i){return card(p[0],p[1],'YouTube',0,i)}).join('')}},
+    {k:'live',t:'Live',it:'streams',n:lives.length,cls:'g-big',html:function(){return lives.map(function(p,i){return card(p[0],p[1],'Live',0,i)}).join('')}},
+    {k:'ba',t:'Before',it:'& after',n:2,cls:'',html:function(){return '<div class="cmp rv" id="cmp" style="--p:50%"><div class="cmp-box">'+
+      '<div class="cmp-layer"><img src="'+thumb('iNxi8hB739s')+'" alt="Raw footage"><span class="vhost" data-auto="iNxi8hB739s"></span></div>'+
+      '<div class="cmp-layer top"><img src="'+thumb('mVAVkV9FzxY')+'" alt="Final edit"><span class="vhost" data-auto="mVAVkV9FzxY"></span></div>'+
+      '<span class="cmp-tag l">Before</span><span class="cmp-tag r">After</span><div class="cmp-line"><span><i class="fas fa-arrows-left-right"></i></span></div>'+
+      '<input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Compare before and after" data-cursor="Drag"></div></div>'+
+      '<div class="strip-foot" style="margin-top:18px"><button class="arrow-link" type="button" data-yt="iNxi8hB739s" data-title="Before: raw footage" style="background:none;border-width:0 0 1px;cursor:pointer">Watch raw <i>&rarr;</i></button>'+
+      '<button class="arrow-link" type="button" data-yt="mVAVkV9FzxY" data-title="After: final edit" style="background:none;border-width:0 0 1px;cursor:pointer">Watch final edit <i>&rarr;</i></button></div>'}}
+  ];
+  var total=reels.length+pods.length+longs.length+lives.length+2;
+  d.getElementById('total').textContent=total;
+  d.getElementById('stats').innerHTML=reels.length+' reels &middot; '+pods.length+' podcasts &middot; '+(longs.length+lives.length)+' long-form';
+
+  var chips=d.getElementById('chips'),ind=d.getElementById('ind'),wrap=d.getElementById('groups'),cur='all';
+  var cats=[['all','All',total]].concat(groups.map(function(g){return [g.k,g.k==='ba'?'Before / After':g.t,g.n]}));
+  chips.insertAdjacentHTML('beforeend',cats.map(function(c){return '<button type="button" role="tab" data-k="'+c[0]+'">'+c[1]+'<small>'+c[2]+'</small></button>'}).join(''));
+
+  function moveInd(){
+    var b=chips.querySelector('button.on');if(!b)return;
+    ind.style.width=b.offsetWidth+'px';ind.style.transform='translateX('+b.offsetLeft+'px)';
+    if(b.offsetLeft<chips.scrollLeft||b.offsetLeft+b.offsetWidth>chips.scrollLeft+chips.clientWidth)chips.scrollTo({left:b.offsetLeft-20,behavior:'smooth'});
+  }
+  function render(){
+    var all=cur==='all';
+    wrap.innerHTML=groups.filter(function(g){return all||g.k===cur}).map(function(g){
+      var more=all&&g.k==='reels'?'<button type="button" data-go="reels">All '+g.n+' reels &rarr;</button>':(all?'<button type="button" data-go="'+g.k+'">Only '+(g.k==='ba'?'before / after':g.t.toLowerCase())+' &rarr;</button>':'');
+      return '<div class="wgroup"><div class="wg-head"><h2>'+g.t+' <em class="it">'+g.it+'</em><sup>'+pad(g.n)+'</sup></h2>'+more+'</div>'+
+        (g.cls?'<div class="'+g.cls+'">'+g.html(all)+'</div>':g.html(all))+'</div>';
+    }).join('');
+    chips.querySelectorAll('button').forEach(function(b){var on=b.dataset.k===cur;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on))});
+    moveInd();
+    UK.observe(wrap);UK.auto(wrap);UK.bind(wrap);
+    var cmp=d.getElementById('cmp');
+    if(cmp){var r=cmp.querySelector('input');r.addEventListener('input',function(){cmp.style.setProperty('--p',r.value+'%')})}
+  }
+  function go(k){
+    if(k===cur)return;cur=k;
+    history.replaceState(null,'','#'+(k==='all'?'':k));
+    var keep=chips.getBoundingClientRect().top;
+    render();
+    /* keep the filter bar where it was, then glide to the start of the results if we are below them */
+    w.scrollBy(0,chips.getBoundingClientRect().top-keep);
+    var t=wrap.getBoundingClientRect().top+w.scrollY-170;
+    if(w.scrollY>t)UK.scrollTo(t);
+    UK.update();
+  }
+  chips.addEventListener('click',function(e){var b=e.target.closest('button');if(b)go(b.dataset.k)});
+  wrap.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+  w.addEventListener('resize',moveInd);
+  if(d.fonts&&d.fonts.ready)d.fonts.ready.then(moveInd);
+  var h=location.hash.slice(1);if(cats.some(function(c){return c[0]===h}))cur=h;
+  render();
+})();
+</script>
+</body>
+</html>

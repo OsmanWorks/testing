@@ -1,0 +1,237 @@
+// =====================================================================
+//  SHOWCASE VIDEOS: change videos and names here (videos aur naam yahan badlein)
+// =====================================================================
+//  PART:       Part ka naam | aik line   (portions ka group)
+//  PORTION:    Portion ka naam | aik line  (aik category, aik wall ki tarah chalti hai)
+//  Phir har video ka link nayi line par paste karein.
+//
+//  - YouTube: Shorts, watch aur youtu.be, sab links chalte hain. Excel ki poori row bhi paste ho sakti hai.
+//  - LinkedIn: "Naam | post ka poora link" likhein (linkedin.com/posts/... ya embed link).
+//    lnkd.in wale chhote links yahan nahi chalte, browser mein khol kar oper se poora link copy karein.
+//  - Naam ka aakhri lafz khud italic ho jata hai. Koi aur hissa italic chahiye to *aise* likhein.
+//  - // se shuru hone wali line sirf note hai, page par nahi aati.
+//  - File save karein, phir browser refresh karein. Ginti khud update ho jati hai.
+// =====================================================================
+
+PART: Ed-tech ads | Ads for entry tests and courses.
+
+PORTION: SAT Video Ads | Ads for SAT prep.
+https://www.youtube.com/shorts/tq0W2gJpO6Y
+https://www.youtube.com/shorts/77sbsHMte-Y
+https://www.youtube.com/shorts/Zm6e-EOcEI4
+https://www.youtube.com/shorts/Ke2twDL6Iw8
+https://www.youtube.com/shorts/vkFDr_DuBTA
+
+PORTION: MDCAT Video Ads | Ads for MDCAT (medical entry test) prep.
+https://www.youtube.com/shorts/jtIxlv2dJak
+https://www.youtube.com/shorts/hXkFxAgfM38
+https://www.youtube.com/shorts/A13dV_QGnhE
+https://www.youtube.com/shorts/4XcfiZH2Qcs
+https://www.youtube.com/shorts/LR-tC3zyl9c
+https://www.youtube.com/shorts/K3Hnm7CX-ug
+https://www.youtube.com/shorts/PgtPfu8rO_E
+https://www.youtube.com/shorts/CdzsCQgfXIk
+https://www.youtube.com/shorts/c_MPApeGRUQ
+https://www.youtube.com/shorts/6AkFxbmGFRA
+https://www.youtube.com/shorts/rAn7SOR789U
+https://www.youtube.com/shorts/eivY8ENGWvA
+https://www.youtube.com/shorts/CNf600Q6KU4
+
+PORTION: BCAT Video Ads | Ads for BCAT prep.
+https://www.youtube.com/shorts/c9eM5D6YZ1g
+https://www.youtube.com/shorts/9prooJeLHGY
+https://www.youtube.com/shorts/qDhcausiav8
+https://www.youtube.com/shorts/5z9ycjBWH0M
+https://www.youtube.com/shorts/rFDkGnaVVew
+https://www.youtube.com/shorts/gGTB7Z7_06Y
+https://www.youtube.com/shorts/-8c8iW53V_s
+https://www.youtube.com/shorts/OktwlwH8jHE
+https://www.youtube.com/shorts/hz2PC3aXfCY
+
+PORTION: ECAT Video Ads | Ads for ECAT (engineering entry test) prep.
+https://www.youtube.com/shorts/7eTf728608Q
+https://www.youtube.com/shorts/OCrDbts6yTk
+https://www.youtube.com/shorts/FryzvD8XCig
+https://www.youtube.com/shorts/y5R2kCNcWqE
+https://www.youtube.com/shorts/gLZY2m0u3hU
+https://www.youtube.com/shorts/ZPUeYE7GVV4
+https://www.youtube.com/shorts/-B3L8yDDgOo
+
+PORTION: Matric & Inter | Ads for Matric and Inter courses.
+https://www.youtube.com/shorts/q6KxVYd5Zh0
+https://www.youtube.com/shorts/lGxfkmFLndk
+https://www.youtube.com/shorts/iJb0Sr1ApaE
+https://www.youtube.com/shorts/DGL-VRji9eM
+https://www.youtube.com/shorts/CRLyBlUn388
+https://www.youtube.com/shorts/8njxG1QZLgM
+https://www.youtube.com/shorts/NZ3QpRbJr5U
+https://www.youtube.com/shorts/gzWwT_aIYNA
+https://www.youtube.com/shorts/fbGjR3MaDh0
+https://www.youtube.com/shorts/6xmCh1CtNfU
+https://www.youtube.com/shorts/-mfDTvghAwI
+https://www.youtube.com/shorts/LCr5xcjSRwM
+https://www.youtube.com/shorts/-HS8nSDb4Po
+https://www.youtube.com/shorts/LlTii7hKAdI
+https://www.youtube.com/shorts/pP2ktyTVPJY
+
+PORTION: Comparison Ads | Side-by-side comparison ads.
+https://www.youtube.com/shorts/6k0NyVFq5jM
+https://www.youtube.com/shorts/aop9-0md9ps
+https://www.youtube.com/shorts/_gQyUon3-nc
+https://www.youtube.com/shorts/JX467llT30E
+https://www.youtube.com/shorts/yFqOwiteRsU
+https://www.youtube.com/shorts/_uZjal23U5A
+
+PORTION: Bahria University Paid Video | A paid video for Bahria University.
+https://www.youtube.com/shorts/IMcqX2Yq0bU
+
+
+PART: Clients & freelance | Work for brands and creators outside Chaajao.
+
+PORTION: Digital Marketing *with Usama Khan* | Digital marketing reels with Usama Khan.
+https://www.youtube.com/shorts/ZznF6-4-7YE
+https://www.youtube.com/shorts/Zk-XRYts0Go
+https://www.youtube.com/shorts/e2tGyURZWuA
+https://www.youtube.com/shorts/LlhafuNOU0o
+
+PORTION: Freelance Work | Edits for freelance clients.
+https://www.youtube.com/shorts/8XSEa6ehpno
+https://www.youtube.com/shorts/GUBnsoe2ZTQ
+https://www.youtube.com/shorts/vaIkeeHpX7o
+https://www.youtube.com/shorts/p9jclkdE3DU
+https://www.youtube.com/shorts/bJyQ_MWbYjE
+https://www.youtube.com/shorts/CKPzr-eJbuE
+https://www.youtube.com/shorts/vnRc3JCh6H4
+https://www.youtube.com/shorts/GKrOc2Ps_M4
+https://www.youtube.com/shorts/2gEp6gU9AXo
+https://www.youtube.com/shorts/LtWTIDMbQrg
+
+
+PART: AI editing | Videos where AI tools do part or all of the work.
+
+PORTION: Other AI Videos | Concept videos built with AI.
+https://www.youtube.com/shorts/Vb0wPAsYw4A
+https://www.youtube.com/shorts/xYqWz3W8XhY
+https://www.youtube.com/shorts/QT6m9AYhKCM
+https://www.youtube.com/shorts/TSIQOK-4oZ0
+https://www.youtube.com/shorts/7tQ0P7UoCZ8
+https://www.youtube.com/shorts/L0Hp0_qfKbc
+https://www.youtube.com/shorts/Qvp7q-fRWdg
+https://www.youtube.com/shorts/uhyrK6GGzvs
+https://www.youtube.com/shorts/nNy0ENE_PaA
+https://www.youtube.com/shorts/zIr8_Ju99ZU
+https://www.youtube.com/shorts/mBej4DboG6w
+https://www.youtube.com/shorts/MCB_wOwixiQ
+
+PORTION: Edit with AI | Videos edited completely with AI.
+https://www.youtube.com/shorts/1SX1AdXhUvs
+https://www.youtube.com/shorts/a6PQP5-R7Ag
+https://www.youtube.com/shorts/GvF0Nk37c3c
+https://www.youtube.com/shorts/DpIztenXjXQ
+https://www.youtube.com/shorts/7k_DDlSmHJk
+https://www.youtube.com/shorts/7704XDPAKOk
+https://www.youtube.com/shorts/p9DdvlGmFsQ
+https://www.youtube.com/shorts/-v4lnhWGwvU
+https://www.youtube.com/shorts/N-GxzWsCRlA
+
+
+PART: Video series | Multi-part series around one university.
+
+PORTION: NUST Series | A NUST video series made with AI.
+https://www.youtube.com/shorts/-hrrfrKDji4
+https://www.youtube.com/shorts/Hc1Whpr__68
+https://www.youtube.com/shorts/bgeR1mshEkA
+https://www.youtube.com/shorts/CUD7QfbNsfk
+https://www.youtube.com/shorts/gIE7YNRP-R4
+https://www.youtube.com/shorts/UW8M5hm5V-E
+https://www.youtube.com/shorts/CEkMROguDa8
+https://www.youtube.com/shorts/wrhU8dqv8RU
+https://www.youtube.com/shorts/C8cUWf3icNw
+https://www.youtube.com/shorts/-aicIbkxguk
+
+PORTION: IBA Series | A video series about IBA.
+https://www.youtube.com/shorts/bEHWu_uPVEY
+https://www.youtube.com/shorts/rno3jDj47Pw
+https://www.youtube.com/shorts/EcxEIJSgSJ8
+https://www.youtube.com/shorts/hu0XGeySbJs
+https://www.youtube.com/shorts/XUUowKb5rLU
+
+
+PART: People | Students and candid moments on camera.
+
+PORTION: Student Testimonials | Students sharing their experience.
+https://www.youtube.com/shorts/nrvt6Qf35GI
+https://www.youtube.com/shorts/jfDmxltjgIQ
+https://www.youtube.com/shorts/P5nb9FtYAs4
+https://www.youtube.com/shorts/g1PMqO8gfQI
+https://www.youtube.com/shorts/lpKKnX9-bm0
+https://www.youtube.com/shorts/F3nnzanI8KE
+https://www.youtube.com/shorts/y0E_2_ajN9g
+https://www.youtube.com/shorts/JHSwusb7e4M
+https://www.youtube.com/shorts/TA5xdSNuWRk
+https://www.youtube.com/shorts/sZEmFf2MGF4
+https://www.youtube.com/shorts/n67rWOuXXP4
+
+PORTION: Studio Candid | A candid video shot in the studio.
+https://www.youtube.com/shorts/wcrwKa_rV4E
+
+
+PART: Social | Memes and everyday reels.
+
+PORTION: Memes | Meme and trend edits.
+https://www.youtube.com/shorts/rWSJC_iufT0
+https://www.youtube.com/shorts/PNuiNXbl6Ig
+https://www.youtube.com/shorts/C7z6LnA54WE
+https://www.youtube.com/shorts/7K8klY1fsJo
+https://www.youtube.com/shorts/kYXFzRPG6L8
+https://www.youtube.com/shorts/EReNyCKNXqE
+https://www.youtube.com/shorts/jG5iJz7sA_Q
+https://www.youtube.com/shorts/AZfUOSfdWag
+https://www.youtube.com/shorts/iHXwe4DguF8
+https://www.youtube.com/shorts/SIZd0QktzjU
+https://www.youtube.com/shorts/dtk377Cb_BM
+
+PORTION: Extra | More short-form reels.
+https://www.youtube.com/shorts/9BcRyGSOZG0
+https://www.youtube.com/shorts/yPQID56yKe0
+https://www.youtube.com/shorts/1JuvJciRL7s
+https://www.youtube.com/shorts/RIf66RBvvBQ
+https://www.youtube.com/shorts/q1tusH6AliA
+https://www.youtube.com/shorts/9S903Ob-2ZU
+https://www.youtube.com/shorts/qCGtTWPw_Zs
+https://www.youtube.com/shorts/79zjhKjthT0
+https://www.youtube.com/shorts/EEGnN6Opm2g
+https://www.youtube.com/shorts/3FbkOBSQ04U
+https://www.youtube.com/shorts/-XVG_GAqIgc
+https://www.youtube.com/shorts/Eev8vyEUuK4
+https://www.youtube.com/shorts/zf-r6htzKQQ
+https://www.youtube.com/shorts/Xi2efytty1c
+https://www.youtube.com/shorts/B8M517BWOtM
+https://www.youtube.com/shorts/52nO17vH6Fk
+https://www.youtube.com/shorts/wpA9B2dU85k
+https://www.youtube.com/shorts/a8Ld9afrdXU
+https://www.youtube.com/shorts/FqRf97bnkkk
+https://www.youtube.com/shorts/XVvxMUdDgyw
+https://www.youtube.com/shorts/ZHDAjQQCR6A
+https://www.youtube.com/shorts/9J6OGF0HERU
+https://www.youtube.com/shorts/3924czockq8
+https://www.youtube.com/shorts/X49LlZf1bVs
+https://www.youtube.com/shorts/ztyribBTLCU
+https://www.youtube.com/shorts/8Oxg-ytQJn8
+https://www.youtube.com/shorts/xEHmaEYFl_Q
+https://www.youtube.com/shorts/M7GBToDKpK4
+
+
+PART: Before & after | Raw footage next to the final edit, shared on LinkedIn.
+
+PORTION: Before *& After* | Raw vs edited, from my LinkedIn. Click one to watch it big.
+Before vs After | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7514205123171143680
+Old Work Series 1 | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7514227614375452672
+Old Work Series 2 | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7515720468503457792
+Old Work Series 3 | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7515728178024394752
+Old Work Series 4 | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7515728651183751168
+Old Work Series 5 | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7515729307890167808
+Old Work Series 6 | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7515734281789485056
+Old Work Series 7 | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7522273957866008576
+Old Work Series 8 | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7522274326599856130
+Old Work Series 9 | https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7522274463795765249

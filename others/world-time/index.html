@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World Time &amp; Meeting Planner | Usman Khan</title>
+<meta name="description" content="Live world clock with seconds, any city or IANA timezone, Pakistan time difference, sunrise and sunset, DST awareness and a meeting planner that finds overlapping working hours. Shareable link.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:type" content="website"><meta property="og:title" content="World Time & Meeting Planner">
+<meta property="og:description" content="Live clocks, Pakistan time difference and a meeting planner for several cities.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/o.css">
+<link rel="stylesheet" href="wt.css">
+</head>
+<body data-title="World Time" style="--pa:#b79cff">
+<header id="o-top"></header>
+<main id="main" class="o-w">
+  <section class="o-hero">
+    <span class="o-k">Clocks &middot; Live</span>
+    <h1 class="o-h1">World <em>time</em></h1>
+    <p class="o-lead">Duniya bhar ka waqt, Pakistan ke muqable mein. Clocks add karein, meeting ka best time dhoondein, link share karein.</p>
+  </section>
+
+  <section class="o-card wt-add" aria-label="Add a city">
+    <div class="wt-search">
+      <label class="o-lb" for="q">Add city or timezone</label>
+      <input class="o-in" id="q" type="search" placeholder="Try: Dubai, London, New York, Asia/Tokyo" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="res" aria-autocomplete="list">
+      <ul id="res" class="wt-res" role="listbox" hidden></ul>
+    </div>
+    <div class="o-chips wt-quick" id="quick"></div>
+    <div class="o-chips"><button class="o-btn sm" id="fmt" type="button">24-hour</button><button class="o-btn sm" id="share" type="button">Copy share link</button><button class="o-btn sm" id="reset" type="button">Reset</button></div>
+  </section>
+
+  <section class="wt-scrub o-card" aria-label="Time travel">
+    <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><span class="o-lb" style="margin:0">Time travel (all clocks)</span><span id="scrubTxt" class="wt-scrubtxt"></span><button class="o-btn sm" id="now" type="button">Back to now</button></div>
+    <input class="o-range" id="scrub" type="range" min="-720" max="1440" step="15" value="0" aria-label="Shift all clocks by minutes">
+  </section>
+
+  <section class="o-sec"><div id="cards" class="wt-cards" aria-live="off"></div><div id="empty" class="o-empty" hidden>No clocks yet. Search a city above.</div></section>
+
+  <section class="o-sec" id="planner">
+    <h2 class="o-h2">Meeting <em>planner</em></h2>
+    <p class="o-lead" style="margin:0 0 16px">Slide the line to pick a time. Green = working hours, amber = early/late, dark = night. Purple band = everyone is free to meet.</p>
+    <div class="o-card">
+      <div class="o-grid o-g4 keep wt-pc">
+        <label class="o-field"><span class="o-lb">Date</span><input class="o-in" id="pdate" type="date"></label>
+        <label class="o-field"><span class="o-lb">Work starts</span><select class="o-sel" id="ws"></select></label>
+        <label class="o-field"><span class="o-lb">Work ends</span><select class="o-sel" id="we"></select></label>
+        <div class="o-field"><span class="o-lb">Base city</span><div id="baseName" class="wt-base"></div></div>
+      </div>
+      <div id="tl" class="wt-tl" role="group" aria-label="24 hour timeline"></div>
+      <label class="o-sr" for="tslider">Meeting time slider</label>
+      <input class="o-range wt-ts" id="tslider" type="range" min="0" max="1425" step="15" value="600">
+      <div id="pickRow" class="wt-pick"></div>
+      <div id="best" class="wt-best" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="o-sec o-note info">Time zone data comes from your browser's built-in Intl / IANA database, so DST changes are automatic. Sunrise and sunset are calculated on your device with the standard NOAA-style solar formula for the main cities listed in the app (no API); for other zones the day/night icon uses 6:00 to 18:00 local time. Pakistan (PKT, UTC+5) has no daylight saving time at present.
+  <div class="o-src" style="border:0;padding:0;margin-top:8px">Sources: <a href="https://www.iana.org/time-zones" target="_blank" rel="noopener">IANA Time Zone Database</a> &middot; <a href="https://gml.noaa.gov/grad/solcalc/calcdetails.html" target="_blank" rel="noopener">NOAA solar calculation details</a> &middot; Last updated: December 2026 (city list)</div></section>
+</main>
+<footer id="o-foot"></footer>
+<script src="../assets/o.js" data-root="../../"></script>
+<script src="cities.js"></script>
+<script src="wt.js"></script>
+</body>
+</html>

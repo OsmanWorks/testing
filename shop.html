@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Premium PC Games — free download, lifetime access, WhatsApp delivery. Usman Khan.">
+<title>Premium PC Games | Usman Khan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root{
+  --ink:#111111;
+  --paper:#FFFFFF;
+  --white:#FFFFFF;
+  --muted:#73777A;
+  --line:#111111;
+  --green:#25B684;
+  --pink:#EF2267;
+  --orange:#F76E2D;
+  --yellow:#FBCB16;
+  --black:#090A0B;
+  --max:1440px;
+  --shadow:5px 5px 0 #111;
+  --shadow-lg:8px 8px 0 #111;
+  --radius:0px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background-color:#fff;
+  background-image:
+    linear-gradient(rgba(17,17,17,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(17,17,17,.055) 1px,transparent 1px);
+  background-size:24px 24px;
+  color:var(--ink);
+  font-family:Archivo,Archivo,Arial,sans-serif;
+  line-height:1.55;
+  overflow-x:hidden;
+}
+img,video,iframe{max-width:100%}
+a{color:inherit}
+::selection{background:var(--green);color:#000}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font-family:inherit;cursor:pointer;background:none;border:none}
+
+.noise{
+  position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");
+  mix-blend-mode:multiply;
+}
+
+/* HEADER */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:900;
+  height:82px;padding:0 5%;
+  display:flex;align-items:center;justify-content:space-between;
+  color:var(--white);
+  transition:.35s ease;
+}
+nav.solid{
+  background:rgba(13,15,16,.94);
+  backdrop-filter:blur(16px);
+  box-shadow:0 1px 0 rgba(255,255,255,.12);
+}
+.nav-logo{
+  color:#fff;text-decoration:none;font-family:Archivo,Archivo,Arial,sans-serif;
+  font-size:1.35rem;font-weight:800;letter-spacing:.08em;
+  flex:0 0 auto;
+}
+.nav-logo span{color:var(--green)}
+.nav-links{display:flex;align-items:center;gap:2px;flex-wrap:nowrap}
+.nav-links a{
+  position:relative;
+  color:rgba(255,255,255,.72);text-decoration:none;
+  font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  padding:9px 11px;border:1px solid transparent;transition:.2s;
+  white-space:nowrap;
+}
+.nav-links a:hover,.nav-links a.active{color:var(--green);border-color:var(--green);box-shadow:3px 3px 0 var(--green)}
+.nav-links a[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+.nav-links a[aria-disabled="true"]:hover{color:rgba(255,255,255,.72);border-color:transparent;box-shadow:none}
+.soon-badge{
+  margin-left:6px;font-size:.52rem;font-weight:800;letter-spacing:.05em;
+  background:var(--pink);color:#fff;padding:2px 5px;vertical-align:middle;
+  text-transform:uppercase;
+}
+.nav-toggle{
+  display:none;width:44px;height:44px;background:transparent;color:#fff;
+  border:1px solid rgba(255,255,255,.35);align-items:center;justify-content:center;
+  cursor:pointer;font-size:1rem;flex:0 0 auto;
+}
+.nav-toggle.open{background:var(--green);color:#000;border-color:var(--green)}
+.nav-toggle .fa-xmark{display:none}.nav-toggle.open .fa-bars{display:none}.nav-toggle.open .fa-xmark{display:inline}
+@media(max-width:1180px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:fixed;top:82px;left:16px;right:16px;
+    display:flex;flex-direction:column;align-items:stretch;
+    background:rgba(13,15,16,.98);backdrop-filter:blur(16px);
+    border:1px solid rgba(255,255,255,.2);padding:6px;
+    max-height:calc(100vh - 100px);overflow-y:auto;
+    opacity:0;visibility:hidden;transform:translateY(-8px);transition:.2s;
+  }
+  .nav-links.open{opacity:1;visibility:visible;transform:none}
+  .nav-links a{text-align:center;padding:14px;font-size:.72rem}
+}
+@media(max-width:700px){
+  nav{height:68px;padding:0 20px}
+  .nav-links{top:68px;left:20px;right:20px}
+}
+
+/* HERO */
+.hero{
+  min-height:78svh;background:var(--ink);color:#fff;position:relative;overflow:hidden;
+  display:flex;align-items:center;padding:150px 5% 70px;
+}
+.hero:after{
+  content:"";position:absolute;width:44vw;height:44vw;right:-14vw;top:-14vw;
+  background:var(--green);opacity:.08;border-radius:50%;filter:blur(2px);
+}
+.hero-inner{width:100%;max-width:var(--max);margin:auto;position:relative;z-index:2}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;color:var(--yellow);
+  border:1px solid rgba(251,203,22,.8);padding:8px 13px;margin-bottom:25px;
+  font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+}
+.eyebrow.dark-on-yellow{color:#000;border-color:#000}
+.dot{width:7px;height:7px;background:var(--yellow);border-radius:50%;animation:blink 2s infinite}
+.eyebrow.dark-on-yellow .dot{background:#000}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{
+  font-family:Archivo,Archivo,Arial,sans-serif;font-size:clamp(3rem,8vw,7rem);
+  line-height:.92;letter-spacing:-.055em;font-weight:800;text-transform:uppercase;
+  text-shadow:5px 5px 0 rgba(37,182,132,.28);
+}
+.hero h1 .green{color:var(--green)}
+.hero-kicker{
+  margin-top:25px;max-width:640px;color:rgba(255,255,255,.72);
+  font-size:clamp(1rem,1.5vw,1.2rem);line-height:1.6;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{
+  min-height:52px;padding:0 24px;display:inline-flex;align-items:center;gap:10px;
+  text-decoration:none;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  border:2px solid #111;box-shadow:4px 4px 0 #111;transition:.2s;
+}
+.btn-primary{background:var(--green);color:#000}
+.btn-primary:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #111}
+.btn-light{border-color:rgba(255,255,255,.5);color:#fff;box-shadow:4px 4px 0 rgba(255,255,255,.4)}
+.btn-light:hover{background:#fff;color:#000;transform:translate(-2px,-2px);box-shadow:7px 7px 0 rgba(255,255,255,.4)}
+
+/* TICKER */
+.ticker{overflow:hidden;white-space:nowrap;background:var(--green);color:#000;border-top:1px solid #000;border-bottom:1px solid #000}
+.ticker-track{display:flex;width:max-content;animation:ticker 26s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-item{
+  padding:14px 28px;font-family:Archivo;font-size:.75rem;font-weight:800;
+  letter-spacing:.1em;text-transform:uppercase;display:inline-flex;align-items:center;gap:28px;
+}
+.ticker-item:after{content:"◆";opacity:.4;font-size:.55rem}
+@keyframes ticker{to{transform:translateX(-50%)}}
+
+/* COMMON */
+.wrap{max-width:var(--max);margin:auto;padding:0 5%}
+.section{padding:120px 0;border-bottom:1px solid var(--line)}
+.section-head{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:end;margin-bottom:52px}
+.section-no{font:700 .75rem Archivo;color:var(--pink);letter-spacing:.12em}
+.section h2{
+  font-family:Archivo,Archivo,Arial,sans-serif;font-size:clamp(2.6rem,5.5vw,5.5rem);
+  line-height:.95;letter-spacing:-.055em;text-transform:uppercase;font-weight:800;
+  text-shadow:5px 5px 0 rgba(37,182,132,.28);
+}
+.section-intro{grid-column:2;max-width:620px;color:var(--muted);margin-top:2px;font-size:1rem}
+.rule{height:1px;background:var(--line);align-self:center;margin-left:20px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+
+/* FEATURE GRID (why buy) */
+.feature-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);box-shadow:var(--shadow)}
+.feature{background:#fff;padding:28px 18px;text-align:center;transition:.2s}
+.feature i{font-size:1.5rem;color:var(--green)}
+.feature:nth-child(2) i{color:var(--orange)}
+.feature:nth-child(3) i{color:var(--pink)}
+.feature:nth-child(4) i{color:var(--green)}
+.feature:nth-child(5) i{color:var(--orange)}
+.feature span{display:block;margin-top:12px;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+
+/* PROOF STRIP */
+.proof{background:var(--pink);color:#000}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid rgba(0,0,0,.35)}
+.proof-item{padding:34px 22px;border-right:1px solid rgba(0,0,0,.35)}
+.proof-item:last-child{border-right:0}
+.proof-num{font:800 clamp(2.2rem,5vw,4.5rem) Archivo;letter-spacing:-.06em;line-height:1}
+.proof-label{font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-top:10px;opacity:.65}
+
+/* GAME CARDS */
+.game-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.game-card{
+  border:2px solid var(--ink);background:#fff;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;overflow:hidden;transition:.2s;cursor:pointer;
+}
+.game-card:hover{transform:translate(-2px,-2px);box-shadow:var(--shadow-lg)}
+.vbox{background:#111;position:relative;aspect-ratio:16/9;overflow:hidden;border-bottom:2px solid var(--ink)}
+.vbox img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9;transition:transform .3s,opacity .3s}
+.game-card:hover .vbox img{transform:scale(1.06);opacity:1}
+.play-btn{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.play-btn i{
+  width:38px;height:38px;background:var(--pink);color:#fff;
+  border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);
+  display:flex;align-items:center;justify-content:center;font-size:.7rem;
+}
+.free-flag{
+  position:absolute;z-index:2;top:8px;left:8px;background:var(--yellow);color:var(--ink);
+  border:2px solid var(--ink);font-size:.5rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  padding:3px 6px;box-shadow:2px 2px 0 var(--ink);
+}
+.gc-body{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.gc-title{font:800 .74rem Archivo;text-transform:uppercase;letter-spacing:.1px;line-height:1.25;min-height:2.5em}
+.gc-platform{font-size:.5rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:4px}
+.gc-platform i{color:var(--green);font-size:.62rem}
+.gc-price-row{display:flex;align-items:baseline;gap:6px;margin-top:2px;padding-top:8px;border-top:1px solid var(--line)}
+.gc-price{font:800 1rem Archivo;color:var(--green)}
+.gc-price-old{font-size:.6rem;color:var(--muted);text-decoration:line-through}
+.gc-buy{
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;width:100%;background:var(--green);color:#000;
+  font-size:.56rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:9px 6px;margin-top:2px;
+  border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);text-decoration:none;transition:.15s;
+}
+.gc-buy:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+
+/* GAME DETAIL MODAL */
+.game-modal-inner{
+  width:100%;max-width:440px;aspect-ratio:auto;
+  border:2px solid var(--ink);box-shadow:var(--shadow-lg);background:#fff;
+  position:relative;
+}
+.game-modal-thumb{aspect-ratio:16/9;background:#111;position:relative;overflow:hidden;border-bottom:2px solid var(--ink)}
+.game-modal-thumb img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.game-modal-thumb a.trailer-link{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:8px;
+  background:rgba(9,10,11,.35);text-decoration:none;color:#fff;
+  font-size:.62rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;transition:.15s;
+}
+.game-modal-thumb a.trailer-link:hover{background:rgba(9,10,11,.55)}
+.game-modal-thumb a.trailer-link i{
+  width:36px;height:36px;background:var(--pink);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);
+  display:flex;align-items:center;justify-content:center;font-size:.65rem;
+}
+.game-modal-body{padding:20px}
+.game-modal-body h3{font:800 1.15rem Archivo;text-transform:uppercase;letter-spacing:-.01em;line-height:1.15;color:var(--ink)}
+.game-modal-note{margin-top:14px;border:2px solid var(--ink);background:var(--yellow);padding:12px 14px}
+.game-modal-note strong{display:block;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:5px}
+.game-modal-note p{font-size:.78rem;color:var(--ink);line-height:1.55;font-weight:500}
+.game-modal-actions{display:flex;flex-direction:column;gap:9px;margin-top:16px}
+.modal-btn{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;
+  border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);text-decoration:none;font-weight:800;
+  font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ink);background:#fff;transition:.15s;
+}
+.modal-btn:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.modal-btn-primary{background:var(--green);color:#000}
+.modal-btn-wa{background:#fff;color:var(--ink)}
+@media(max-width:700px){
+  .game-modal-inner{max-width:92vw}
+  .game-modal-body{padding:16px}
+}
+
+/* FAQ */
+.faq-list{border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:22px 20px;text-align:left;font:800 .8rem Archivo;color:var(--ink);
+  text-transform:uppercase;letter-spacing:.3px;transition:.2s;
+}
+.faq-q:hover{background:rgba(251,203,22,.16)}
+.faq-q i{color:var(--pink);transition:transform .25s;flex-shrink:0}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-item.open .faq-a{max-height:220px;padding-bottom:20px}
+.faq-a p{font-size:.85rem;color:var(--muted);line-height:1.7;max-width:640px}
+
+/* CONTACT */
+.contact{background:var(--yellow);color:#000;padding:110px 5%;position:relative;overflow:hidden}
+.contact-inner{max-width:var(--max);margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}
+.contact h2{font:800 clamp(2.6rem,6vw,6rem) Archivo;line-height:.9;letter-spacing:-.06em;text-transform:uppercase}
+.contact p{font-weight:600;max-width:520px;margin-top:22px}
+.contact-actions{display:flex;flex-direction:column;gap:10px}
+.contact-btn{
+  display:flex;align-items:center;justify-content:space-between;padding:20px 22px;
+  border:2px solid #111;box-shadow:4px 4px 0 #111;text-decoration:none;font-weight:800;
+  font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;transition:.2s;
+}
+.contact-btn:hover{background:#000;color:#fff;transform:translate(-2px,-2px);box-shadow:7px 7px 0 #111}
+
+/* FOOTER */
+footer{background:var(--ink);color:#fff;padding:32px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.f-logo{font:800 1.3rem Archivo;letter-spacing:.08em}
+.f-logo span{color:var(--green)}
+.f-copy{font-size:.65rem;color:rgba(255,255,255,.45);letter-spacing:.06em;text-transform:uppercase;text-align:right}
+
+/* VIDEO MODAL */
+.video-modal{position:fixed;inset:0;z-index:2000;background:rgba(9,10,11,.94);display:none;align-items:center;justify-content:center;padding:5%}
+.video-modal.open{display:flex}
+.video-modal-inner{width:100%;max-width:960px;aspect-ratio:16/9;position:relative;border:2px solid var(--ink);box-shadow:var(--shadow-lg);background:#000}
+.video-modal-inner iframe{width:100%;height:100%;border:none;display:block}
+.video-modal-close{
+  position:absolute;top:-48px;right:0;background:var(--yellow);color:var(--ink);width:38px;height:38px;
+  display:flex;align-items:center;justify-content:center;font-size:1rem;
+  border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);transition:.15s;
+}
+.video-modal-close:hover{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--ink)}
+
+/* MOBILE */
+@media(max-width:1024px){
+  .feature-grid{grid-template-columns:repeat(3,1fr)}
+  .feature:nth-child(3n){border-right:0}
+  .proof-grid{grid-template-columns:repeat(2,1fr)}
+  .proof-item:nth-child(2){border-right:0}
+  .proof-item:nth-child(-n+2){border-bottom:1px solid rgba(0,0,0,.35)}
+  .game-grid{grid-template-columns:repeat(3,1fr)}
+  .contact-inner{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  .hero{padding:110px 20px 55px;min-height:auto}
+  .hero-actions{flex-direction:column}
+  .btn{width:100%;justify-content:center}
+  .wrap{padding:0 20px}
+  .section{padding:72px 0}
+  .section-head{grid-template-columns:auto 1fr;gap:10px;margin-bottom:34px}
+  .section h2{font-size:clamp(2.3rem,12vw,3.6rem)}
+  .section-intro{grid-column:1/-1;font-size:.92rem}
+  .rule{display:none}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .feature:nth-child(2n){border-right:0}
+  .feature{border-right:0}
+  .game-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .gc-title{font-size:.7rem}
+  .game-modal-body{padding:18px}
+  .proof-grid{grid-template-columns:1fr 1fr}
+  .proof-item{padding:24px 14px}
+  .contact{padding:80px 20px}
+  .contact-inner{gap:36px}
+  footer{padding:25px 20px;flex-direction:column;text-align:center}
+  .f-copy{text-align:center}
+}
+@media(max-width:380px){
+  .hero h1{font-size:clamp(2.6rem,16vw,3.6rem)}
+  .game-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .gc-title{font-size:.62rem;min-height:2.2em}
+  .gc-buy{font-size:.5rem;padding:8px 4px}
+  .feature-grid{grid-template-columns:1fr 1fr}
+  .proof-grid{grid-template-columns:1fr}
+  .proof-item{border-right:0!important;border-bottom:1px solid rgba(0,0,0,.35)}
+  .proof-item:last-child{border-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<link rel="stylesheet" href="nav.css?v=9">
+<link rel="stylesheet" href="abtc-theme.css?v=8">
+</head>
+
+<body>
+<div class="noise" aria-hidden="true"></div>
+
+<header id="u-header"></header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner reveal">
+    <div class="eyebrow"><span class="dot"></span> Free Giveaway · Limited Time</div>
+    <h1>PREMIUM PC <span class="green">GAMES</span></h1>
+    <p class="hero-kicker">Clean installation files, no antivirus hassle, lifetime access. Browse official trailers below and order directly on WhatsApp — every title is free.</p>
+    <div class="hero-actions">
+      <a href="#games" class="btn btn-primary"><i class="fas fa-gamepad"></i> Browse Games</a>
+      <a href="https://wa.me/923072969303?text=Hi%20Usman%2C%20I%20want%20to%20know%20more%20about%20the%20free%20games%20giveaway." target="_blank" rel="noopener" class="btn btn-light"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ANNOUNCEMENT TICKER -->
+<div class="ticker" aria-label="Shop highlights ticker">
+  <div class="ticker-track" id="tickerTrack">
+    <span class="ticker-item">36+ Games</span>
+    <span class="ticker-item">Instant Delivery</span>
+    <span class="ticker-item">Lifetime Access</span>
+    <span class="ticker-item">No AV Hassle</span>
+    <span class="ticker-item">WhatsApp Support</span>
+    <span class="ticker-item">Windows 10 &amp; 11</span>
+    <span class="ticker-item">36+ Games</span>
+    <span class="ticker-item">Instant Delivery</span>
+    <span class="ticker-item">Lifetime Access</span>
+    <span class="ticker-item">No AV Hassle</span>
+    <span class="ticker-item">WhatsApp Support</span>
+    <span class="ticker-item">Windows 10 &amp; 11</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- WHY BUY -->
+  <section class="section" id="why">
+    <div class="section-head reveal">
+      <span class="section-no">01</span>
+      <h2>Why Buy From Us</h2>
+      <div class="rule"></div>
+      <p class="section-intro">No shady links, no hidden costs — just clean files, a step-by-step guide and a real person to message if anything goes wrong.</p>
+    </div>
+    <div class="feature-grid reveal" role="list">
+      <div class="feature" role="listitem"><i class="fas fa-shield-alt"></i><span>Win 10 &amp; 11</span></div>
+      <div class="feature" role="listitem"><i class="fas fa-ban"></i><span>No AV Hassle</span></div>
+      <div class="feature" role="listitem"><i class="fas fa-infinity"></i><span>Lifetime Access</span></div>
+      <div class="feature" role="listitem"><i class="fas fa-bolt"></i><span>Fast Delivery</span></div>
+      <div class="feature" role="listitem"><i class="fab fa-whatsapp"></i><span>WA Support</span></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- PROOF STRIP -->
+<section class="section proof">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-no" style="color:#000">02</span>
+      <h2 style="text-shadow:none">By The Numbers</h2>
+      <div class="rule" style="background:rgba(0,0,0,.35)"></div>
+      <p class="section-intro" style="color:rgba(0,0,0,.62)">Every title below is delivered the same way: fast, clean, and fully free.</p>
+    </div>
+    <div class="proof-grid">
+      <div class="proof-item reveal"><div class="proof-num" data-target="36" data-suffix="+" id="gameCountNum">36+</div><div class="proof-label">Games Available</div></div>
+      <div class="proof-item reveal"><div class="proof-num" data-target="100" data-suffix="%">100%</div><div class="proof-label">Free Titles</div></div>
+      <div class="proof-item reveal"><div class="proof-num" data-target="0" data-suffix="">0</div><div class="proof-label">Antivirus Issues</div></div>
+      <div class="proof-item reveal"><div class="proof-num" data-target="24" data-suffix="h">24h</div><div class="proof-label">Avg. Delivery</div></div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- GAMES -->
+  <section class="section" id="games">
+    <div class="section-head reveal">
+      <span class="section-no">03</span>
+      <h2>Games</h2>
+      <div class="rule"></div>
+      <span class="section-intro" id="gameCount" style="grid-column:2;font-weight:700;color:var(--ink)"></span>
+    </div>
+    <div class="game-grid" id="gameGrid"></div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="border-bottom:none">
+    <div class="section-head reveal">
+      <span class="section-no">04</span>
+      <h2>FAQ</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q">Do I need to turn off my antivirus?<i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>Step-by-step instructions are included in the installation guide. If you need help, we're available on WhatsApp too.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How long does delivery take?<i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>Once payment is confirmed, the download link is usually sent on WhatsApp within a few hours.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Are updates free?<i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>Major updates for purchased games are provided free. Just message us on WhatsApp when a new update is available.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How do I install the game?<i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>Every game comes with a step-by-step installation guide. WhatsApp support is available if you run into any issue.</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- CONTACT / FINAL CTA -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <div class="eyebrow dark-on-yellow"><span class="dot"></span> Free &amp; Instant</div>
+      <h2>Message Us To Get Your Free Game</h2>
+      <p>Tap "Get It Free" on any game above, or message us directly on WhatsApp — most orders are delivered within a few hours.</p>
+    </div>
+    <div class="contact-actions reveal">
+      <a class="contact-btn" href="https://wa.me/923072969303?text=Hi%20Usman%2C%20I%20want%20to%20know%20more%20about%20the%20free%20games%20giveaway." target="_blank" rel="noopener"><span><i class="fab fa-whatsapp"></i> WhatsApp</span><i class="fas fa-arrow-right"></i></a>
+      <a class="contact-btn" href="mailto:osman.chaajao@gmail.com"><span><i class="fas fa-envelope"></i> Email</span><i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">UK<span>.</span></div>
+  <div class="f-copy">© 2026 Usman Khan — Free PC Games. All rights reserved.</div>
+</footer>
+
+<!-- GAME DETAIL MODAL -->
+<div class="video-modal" id="gameModal">
+  <div class="video-modal-inner game-modal-inner">
+    <button class="video-modal-close" id="gameModalClose" aria-label="Close">✕</button>
+    <div class="game-modal-thumb">
+      <img id="gameModalThumb" src="" alt="">
+      <a id="gameModalTrailer" class="trailer-link" href="#" target="_blank" rel="noopener"><i class="fas fa-play"></i> Watch Trailer</a>
+    </div>
+    <div class="game-modal-body">
+      <h3 id="gameModalTitle">Game Title</h3>
+      <div class="game-modal-note">
+        <strong>How To Install</strong>
+        <p>Download the file from Drive, extract the ZIP, then run <b>setup.exe</b> and follow the on-screen steps. WhatsApp us if you get stuck at any step.</p>
+      </div>
+      <div class="game-modal-actions">
+        <a id="gameModalDownload" class="modal-btn modal-btn-primary" href="https://drive.google.com/drive/folders/1dF990efu6RnBWGep3oe_NeCXea7A29Rz?usp=drive_link" target="_blank" rel="noopener"><span><i class="fab fa-google-drive"></i> Download From Drive</span><i class="fas fa-arrow-right"></i></a>
+        <a id="gameModalWhatsapp" class="modal-btn modal-btn-wa" href="#" target="_blank" rel="noopener"><span><i class="fab fa-whatsapp"></i> Need Help? Message Us</span><i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ─────────────────────────────────────────────
+// NAV — same behavior pattern as index.html
+// ─────────────────────────────────────────────
+
+
+// ─────────────────────────────────────────────
+// GAME CATALOG — every game is FREE via WhatsApp
+// ─────────────────────────────────────────────
+const WHATSAPP_NUMBER = "923072969303";
+
+const games = [
+  { title: "Assassin's Creed 2",                 yt: "R20-MOOZPpY", oldPrice: "799"  },
+  { title: "Assassin's Creed 3",                  yt: "pAb-Joqhrz8", oldPrice: "799"  },
+  { title: "Assassin's Creed Brotherhood",        yt: "BU3lLlALCuk", oldPrice: "799"  },
+  { title: "Assassin's Creed Revelations",        yt: "ZqEWW4Hzb8M", oldPrice: "799"  },
+  { title: "Assassin's Creed Unity",              yt: "KF54Wf2s8PQ", oldPrice: "899"  },
+  { title: "Batman: Arkham Knight",               yt: "NGgRDKTfIA4", oldPrice: "899"  },
+  { title: "Battlefield 5",                       yt: "fb1MR85XFOc", oldPrice: "999"  },
+  { title: "Call of Duty 2",                      yt: "Yh9V77xd8o8", oldPrice: "699"  },
+  { title: "Call of Duty: Modern Warfare",        yt: "jBxn9EyQdtg", oldPrice: "999"  },
+  { title: "Call of Duty: WWII",                  yt: "D4Q_XYVescc", oldPrice: "999"  },
+  { title: "Cricket 24",                          yt: "iNiWkeDpe0Q", oldPrice: "1299", size: "67 GB" },
+  { title: "Cyberpunk 2077",                      yt: "UnA7tepsc7s", oldPrice: "799"  },
+  { title: "Devil May Cry 5",                     yt: "4kRwyoWRQYU", oldPrice: "899"  },
+  { title: "Devil May Cry 4: Special Edition",    yt: "JLVguhUWiKQ", oldPrice: "699"  },
+  { title: "Dying Light",                         yt: "NMunBZHYeH0", oldPrice: "799"  },
+  { title: "Euro Truck Simulator 2",              yt: "xlTuC18xVII", oldPrice: "699"  },
+  { title: "Fallout 3: Game of the Year Edition", yt: "KP3HIdf6hiI", oldPrice: "699"  },
+  { title: "Far Cry 3",                           yt: "i2c1f_RDgGg", oldPrice: "699"  },
+  { title: "FIFA 23",                             yt: "-nKkz2mtORU", oldPrice: "899"  },
+  { title: "Forza Horizon 4",                     yt: "RCRYs7yfeo4", oldPrice: "999"  },
+  { title: "Forza Horizon 5",                     yt: "Rv7xLt5yNsM", oldPrice: "999"  },
+  { title: "God of War Collection (1 & 2)",       yt: "c0xVP5vlpSs", oldPrice: "799"  },
+  { title: "Grand Theft Auto V",                  yt: "hvoD7ehZPcM", oldPrice: "799"  },
+  { title: "Hitman: World of Assassination",      yt: "ZMO3_rIvUBw", oldPrice: "999"  },
+  { title: "Minecraft",                           yt: "qNMfF9TYETM", oldPrice: "699"  },
+  { title: "Mortal Kombat XL",                    yt: "WVa8-c07Uxw", oldPrice: "799"  },
+  { title: "Need for Speed Heat",                 yt: "9ewiJJe_nYI", oldPrice: "899"  },
+  { title: "Resident Evil 0",                     yt: "R4HVh7AIjQI", oldPrice: "699"  },
+  { title: "Resident Evil Village",               yt: "Udnu2LBPdRc", oldPrice: "999"  },
+  { title: "Marvel's Spider-Man: Miles Morales",  yt: "U-1cn1yOKYc", oldPrice: "899"  },
+  { title: "Watch Dogs",                          yt: "CH8HZ0TK5-U", oldPrice: "699"  },
+  { title: "Watch Dogs 2",                        yt: "2GIVVsTKTLg", oldPrice: "799"  },
+  { title: "Hogwarts Legacy",                     yt: "BtyBjOW8sGY", oldPrice: "1199" },
+  { title: "Marvel's Spider-Man Remastered",      yt: "zFzcIC-AAcE", oldPrice: "899"  },
+  { title: "Red Dead Redemption 2",               yt: "gmA6MrX81z4", oldPrice: "1199" },
+  { title: "Tekken 7",                            yt: "BjoY8Cn53ng", oldPrice: "799"  },
+  { title: "The Last of Us Part I",               yt: "R2Ebc_OFeug", oldPrice: "1199" },
+];
+
+const grid = document.getElementById('gameGrid');
+document.getElementById('gameCount').textContent = games.length + ' TITLES';
+
+games.forEach((g, i) => {
+  const card = document.createElement('div');
+  card.className = 'game-card';
+  card.dataset.index = i;
+  card.innerHTML = `
+    <div class="vbox" role="button" tabindex="0" aria-label="View ${g.title}">
+      <span class="free-flag">Free</span>
+      <img loading="lazy" src="https://img.youtube.com/vi/${g.yt}/hqdefault.jpg" alt="${g.title} trailer thumbnail">
+      <div class="play-btn"><i class="fas fa-play"></i></div>
+    </div>
+    <div class="gc-body">
+      <h3 class="gc-title">${g.title}</h3>
+      <span class="gc-platform"><i class="fab fa-windows"></i> Windows 10 / 11${g.size ? ' · ' + g.size : ''}</span>
+      <div class="gc-price-row">
+        <span class="gc-price-old">Rs. ${g.oldPrice}</span>
+        <span class="gc-price">FREE</span>
+      </div>
+      <button type="button" class="gc-buy"><i class="fab fa-whatsapp"></i> Get It Free</button>
+    </div>
+  `;
+  grid.appendChild(card);
+});
+
+// keep the "By the numbers" games count in sync with the real catalog
+document.getElementById('gameCountNum').dataset.target = games.length;
+
+// ── Game detail popup: thumbnail + download + how-to-install + WhatsApp ──
+const modal = document.getElementById('gameModal');
+const modalThumb = document.getElementById('gameModalThumb');
+const modalTrailer = document.getElementById('gameModalTrailer');
+const modalTitle = document.getElementById('gameModalTitle');
+const modalWhatsapp = document.getElementById('gameModalWhatsapp');
+
+function openGameModal(game) {
+  modalThumb.src = `https://img.youtube.com/vi/${game.yt}/hqdefault.jpg`;
+  modalThumb.alt = game.title + ' trailer thumbnail';
+  modalTrailer.href = `https://www.youtube.com/watch?v=${game.yt}`;
+  modalTitle.textContent = game.title;
+  const waMsg = encodeURIComponent(`Hi Usman, I want the FREE download of "${game.title}".`);
+  modalWhatsapp.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}`;
+  modal.classList.add('open');
+}
+function closeGameModal() {
+  modal.classList.remove('open');
+}
+
+grid.addEventListener('click', (e) => {
+  const card = e.target.closest('.game-card');
+  if (card) openGameModal(games[card.dataset.index]);
+});
+grid.addEventListener('keydown', (e) => {
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('vbox')) {
+    e.preventDefault();
+    const card = e.target.closest('.game-card');
+    if (card) openGameModal(games[card.dataset.index]);
+  }
+});
+document.getElementById('gameModalClose').addEventListener('click', closeGameModal);
+modal.addEventListener('click', (e) => { if (e.target === modal) closeGameModal(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeGameModal(); });
+
+// ── FAQ accordion ──
+document.querySelectorAll('.faq-q').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var item = btn.closest('.faq-item');
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function (i) { i.classList.remove('open'); });
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+
+// ─────────────────────────────────────────────
+// SCROLL REVEALS + COUNTERS — same pattern as index.html
+// ─────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', function(){
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const reveals = document.querySelectorAll('.reveal');
+  if(reduced){ reveals.forEach(el=>el.classList.add('in')); }
+  else{
+    const ro = new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          ro.unobserve(entry.target);
+        }
+      });
+    },{threshold:.12});
+    reveals.forEach(el=>ro.observe(el));
+  }
+
+  const counters = document.querySelectorAll('[data-target]');
+  const counterObserver = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(!entry.isIntersecting) return;
+      const el = entry.target;
+      const target = Number(el.dataset.target);
+      const suffix = el.dataset.suffix || '';
+      if(reduced){ el.textContent = target+suffix; counterObserver.unobserve(el); return; }
+      const start = performance.now(), duration = 1400;
+      function tick(now){
+        const p = Math.min((now-start)/duration,1);
+        const eased = 1-Math.pow(1-p,3);
+        el.textContent = Math.floor(target*eased)+suffix;
+        if(p<1) requestAnimationFrame(tick);
+        else el.textContent = target+suffix;
+      }
+      requestAnimationFrame(tick);
+      counterObserver.unobserve(el);
+    });
+  },{threshold:.6});
+  counters.forEach(el=>counterObserver.observe(el));
+});
+</script>
+<script src="ui.js?v=11"></script>
+</body>
+</html>

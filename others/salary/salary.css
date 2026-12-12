@@ -1,0 +1,25 @@
+.sl-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:14px;align-items:start}
+@media(max-width:900px){.sl-grid{grid-template-columns:1fr}}
+.sl-big{font:800 1.6rem/1 var(--font);min-height:62px;letter-spacing:-.03em}
+.sl-hint{font-size:.8rem;color:var(--mute);margin-top:8px}
+.sl-more{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
+.sl-more summary{cursor:pointer;font:700 .72rem/1 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);list-style:none}
+.sl-more summary:before{content:"+ ";color:var(--pa)}.sl-more[open] summary:before{content:"- "}
+.sl-chk{display:flex;gap:10px;align-items:center;margin-top:14px;font-size:.88rem}
+.sl-chk input{accent-color:var(--pa);width:18px;height:18px}
+.sl-out{background:radial-gradient(110% 80% at 100% 0%,color-mix(in srgb,var(--pa) 14%,var(--card)),var(--card) 60%);position:sticky;top:76px}
+@media(max-width:900px){.sl-out{position:static}}
+.sl-take{font:800 clamp(2.6rem,7vw,4.4rem)/1 var(--font);margin:8px 0 6px;color:var(--fg);word-break:break-word}
+.sl-sub{color:var(--mute);font-size:.9rem}
+.sl-stack{display:flex;height:14px;border-radius:99px;overflow:hidden;margin-top:18px;background:var(--soft)}
+.sl-stack i{display:block;height:100%;transition:width .35s var(--ease)}
+.sl-leg{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:.78rem;color:var(--mute)}
+.sl-leg span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px}
+.sl-m b{font:800 1.4rem/1 var(--font);display:block}
+.sl-raise{margin-top:16px;display:grid;gap:8px;font-size:.92rem}
+.sl-raise b{color:var(--pa)}
+.sl-raise .row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+#curve{width:100%;height:auto;margin-top:10px}
+.o-tbl tfoot td{font-weight:700;border-top:1px solid var(--line)}
+.o-tbl tr.hit td{background:color-mix(in srgb,var(--pa) 10%,transparent)}
+code{background:var(--soft);padding:2px 6px;border-radius:6px;font-size:.85em}

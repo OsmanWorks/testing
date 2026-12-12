@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Others: Tools, Games and Calculators | Usman Khan</title>
+<meta name="description" content="Free tools by Usman Khan: internet speed test, Pakistan salary and tax calculator, world time and meeting planner, Rickshaw Rush game and private in-browser mini tools.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:type" content="website"><meta property="og:title" content="Others | Usman Khan">
+<meta property="og:description" content="Speed test, salary calculator, world time, a game and mini tools.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/o.css">
+<style>
+.hb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.hb-c{position:relative;display:flex;flex-direction:column;gap:10px;min-height:210px;padding:24px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 16%,var(--card)),var(--card) 62%);text-decoration:none;transition:transform .45s var(--ease),border-color .25s}
+.hb-c:hover{transform:translateY(-4px);border-color:var(--c)}
+.hb-i{font-size:2rem;line-height:1}
+.hb-c h2{font:800 1.45rem/1 var(--font);letter-spacing:-.03em;text-transform:uppercase}
+.hb-c p{color:var(--mute);font-size:.94rem}
+.hb-go{margin-top:auto;font:700 .72rem/1 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+</style>
+</head>
+<body data-title="Others" style="--pa:#FF4A1C">
+<header id="o-top"></header>
+<main id="main" class="o-w">
+  <section class="o-hero">
+    <span class="o-k">Free &middot; No sign-up</span>
+    <h1 class="o-h1">Others<em>.</em> Useful <em>stuff</em></h1>
+    <p class="o-lead">Kaam ki tools aur ek game. Sab browser mein chalte hain, aapki files kahin upload nahi hoti.</p>
+  </section>
+  <label class="o-sr" for="hq">Search tools</label>
+  <input class="o-in" id="hq" type="search" placeholder="Search: speed, tax, time, game, pdf..." style="max-width:420px;margin-bottom:18px">
+  <section class="hb-grid" id="grid" aria-live="polite">
+    <a class="hb-c" style="--c:#19d3ff" href="speed-test/index.html" data-k="speed internet ping download upload net"><span class="hb-i" aria-hidden="true">&#9889;</span><h2>Speed test</h2><p>Live download, upload, ping and jitter with a per-second chart and a downloadable report.</p><span class="hb-go">Open &rarr;</span></a>
+    <a class="hb-c" style="--c:#3ddc97" href="salary/index.html" data-k="salary tax income fbr calculator tankhwah"><span class="hb-i" aria-hidden="true">&#128176;</span><h2>Salary calculator</h2><p>Pakistan income tax for tax year 2027: gross to net, net to gross, payslip PDF.</p><span class="hb-go">Open &rarr;</span></a>
+    <a class="hb-c" style="--c:#b79cff" href="world-time/index.html" data-k="time clock world meeting timezone"><span class="hb-i" aria-hidden="true">&#127757;</span><h2>World time</h2><p>Live clocks, Pakistan time difference, sunrise and a meeting planner.</p><span class="hb-go">Open &rarr;</span></a>
+    <a class="hb-c" style="--c:#ffb02e" href="game/index.html" data-k="game rickshaw play fun"><span class="hb-i" aria-hidden="true">&#128661;</span><h2>Rickshaw Rush</h2><p>One-thumb endless runner. Dodge trucks, grab chai coins, beat your best.</p><span class="hb-go">Play &rarr;</span></a>
+    <a class="hb-c" style="--c:#ff6bd6" href="mini-tools/index.html" data-k="tools audio background remover pdf qr gif image json password words"><span class="hb-i" aria-hidden="true">&#129520;</span><h2>Mini tools</h2><p>Audio enhancer, background remover, PDF, image compressor, GIF, QR and more. Private.</p><span class="hb-go">Open &rarr;</span></a>
+  </section>
+  <div id="none" class="o-empty" hidden>No tool matches that search.</div>
+</main>
+<footer id="o-foot"></footer>
+<script src="assets/o.js" data-root="../"></script>
+<script>
+(function(){var q=document.getElementById('hq'),cs=[].slice.call(document.querySelectorAll('.hb-c'));q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;cs.forEach(function(c){var m=!v||(c.textContent+' '+c.dataset.k).toLowerCase().indexOf(v)>-1;c.hidden=!m;if(m)n++});document.getElementById('none').hidden=n>0})})();
+</script>
+</body>
+</html>

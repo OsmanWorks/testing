@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internet Speed Test | Usman Khan</title>
+<meta name="description" content="Live internet speed test with per-second chart, download, upload, ping, jitter and packet-loss estimate. Downloadable PDF, TXT and CSV report. Free, runs in your browser.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:type" content="website"><meta property="og:title" content="Internet Speed Test | Usman Khan">
+<meta property="og:description" content="Live speed test with per-second chart and a full downloadable report.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/o.css">
+<link rel="stylesheet" href="speed.css">
+</head>
+<body data-title="Speed Test" style="--pa:#19d3ff">
+<header id="o-top"></header>
+<main id="main" class="o-w">
+  <section class="o-hero">
+    <span class="o-k">Network &middot; Live</span>
+    <h1 class="o-h1">Internet <em>speed</em> test</h1>
+    <p class="o-lead">Apna net kitna tez hai? Press Start. Live speed every second, then a full report you can save.</p>
+  </section>
+
+  <section class="st-stage o-card" aria-label="Speed test">
+    <div class="st-main">
+      <div class="st-gauge">
+        <div class="st-phase" id="phase" aria-live="polite">Ready</div>
+        <div class="st-big o-num"><span id="live">0.0</span><small>Mbps</small></div>
+        <div class="st-sub" id="sub">Press start to begin</div>
+        <div class="o-bar st-prog"><i id="prog"></i></div>
+      </div>
+      <canvas id="chart" class="st-chart" width="900" height="260" role="img" aria-label="Live speed chart"></canvas>
+    </div>
+    <div class="st-ctl">
+      <button class="o-btn fill st-go" id="go" type="button">Start test</button>
+      <button class="o-btn" id="stop" type="button" disabled>Stop</button>
+    </div>
+    <div id="err" class="o-note" role="alert" hidden></div>
+  </section>
+
+  <section class="o-grid o-g4 keep st-tiles" aria-label="Results">
+    <div class="o-card st-t"><span class="o-lb">Download</span><b class="o-num" id="rDown">&ndash;</b><small>Mbps</small></div>
+    <div class="o-card st-t"><span class="o-lb">Upload</span><b class="o-num" id="rUp">&ndash;</b><small>Mbps</small></div>
+    <div class="o-card st-t"><span class="o-lb">Ping</span><b class="o-num" id="rPing">&ndash;</b><small>ms</small></div>
+    <div class="o-card st-t"><span class="o-lb">Jitter</span><b class="o-num" id="rJit">&ndash;</b><small>ms</small></div>
+    <div class="o-card st-t"><span class="o-lb">Packet loss (est.)</span><b class="o-num" id="rLoss">&ndash;</b><small>%</small></div>
+    <div class="o-card st-t"><span class="o-lb">Server</span><b id="rSrv" style="font-size:1.1rem">&ndash;</b><small>Cloudflare edge</small></div>
+    <div class="o-card st-t" style="grid-column:span 2"><span class="o-lb">Connection</span><b id="rConn" style="font-size:1.1rem">&ndash;</b><small id="rConnS"></small></div>
+  </section>
+
+  <section class="o-sec" id="report" hidden>
+    <h2 class="o-h2">Your <em>report</em></h2>
+    <div class="o-grid o-g2" style="margin-top:6px">
+      <div class="o-card">
+        <h3 class="o-h3">Can you use it for&hellip;</h3>
+        <ul class="st-rate" id="rating"></ul>
+        <p class="o-note info" style="margin-top:14px">Rule-of-thumb limits: HD video about 5 Mbps, 4K about 15-25 Mbps (Netflix guidance), gaming wants ping under 50 ms and low jitter, video calls about 3 Mbps both ways.</p>
+      </div>
+      <div class="o-card">
+        <h3 class="o-h3">Compare with my plan</h3>
+        <label class="o-field" style="margin-top:12px"><span class="o-lb">Plan speed you pay for (Mbps)</span><input class="o-in" id="plan" type="number" min="1" step="1" inputmode="decimal" placeholder="e.g. 20"></label>
+        <div id="planOut" class="st-plan" aria-live="polite">Enter your plan speed to see how much you actually get.</div>
+        <div style="margin-top:18px" class="o-grid o-g2 keep">
+          <div><span class="o-lb">Device</span><div id="dDev" class="st-sm"></div></div>
+          <div><span class="o-lb">Browser</span><div id="dBr" class="st-sm"></div></div>
+          <div><span class="o-lb">Time</span><div id="dTime" class="st-sm"></div></div>
+          <div><span class="o-lb">Network API</span><div id="dNet" class="st-sm"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="o-card" style="margin-top:14px">
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
+        <h3 class="o-h3">Per-second log</h3>
+        <div class="o-chips"><button class="o-btn sm" id="dlPdf" type="button">PDF</button><button class="o-btn sm" id="dlTxt" type="button">TXT</button><button class="o-btn sm" id="dlCsv" type="button">CSV</button><button class="o-btn sm fill" id="cpShare" type="button">Copy share text</button></div>
+      </div>
+      <div class="o-tbl-w st-log" style="margin-top:14px"><table class="o-tbl"><thead><tr><th>Second</th><th>Phase</th><th class="r">Speed (Mbps)</th></tr></thead><tbody id="logBody"></tbody></table></div>
+    </div>
+  </section>
+
+  <section class="o-sec">
+    <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:end;margin-bottom:14px"><h2 class="o-h2" style="margin:0">Test <em>history</em></h2><button class="o-btn sm" id="clrHist" type="button">Clear history</button></div>
+    <div class="o-grid o-g2">
+      <div class="o-card"><canvas id="trend" width="700" height="220" role="img" aria-label="Trend of past download and upload speeds"></canvas><div class="st-leg"><span><i style="background:#19d3ff"></i>Download</span><span><i style="background:#ff4a1c"></i>Upload</span></div></div>
+      <div class="o-card"><div class="o-tbl-w" style="max-height:260px"><table class="o-tbl"><thead><tr><th>When</th><th class="r">Down</th><th class="r">Up</th><th class="r">Ping</th></tr></thead><tbody id="histBody"></tbody></table></div></div>
+    </div>
+  </section>
+
+  <section class="o-sec o-note info">
+    <b>How it works.</b> The test uses Cloudflare's public speed endpoints (speed.cloudflare.com) with several parallel streams, a 3-second warm-up that is not counted, then 10 seconds of measurement per direction. Packet loss is an <b>estimate</b>: browsers cannot send raw ICMP packets, so we count failed or timed-out tiny HTTPS requests. Results depend on the server distance, your device, Wi-Fi and background downloads. Nothing is uploaded except random test data; your history stays in this browser only.
+    <div class="o-src" style="border:0;padding:0;margin-top:10px">Source: <a href="https://speed.cloudflare.com/" target="_blank" rel="noopener">Cloudflare Speed Test endpoints</a> &middot; Network Information API (where your browser supports it).</div>
+  </section>
+</main>
+<footer id="o-foot"></footer>
+<script src="../assets/o.js" data-root="../../"></script>
+<script src="speed.js"></script>
+</body>
+</html>

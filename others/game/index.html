@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rickshaw Rush: Endless Road Game | Usman Khan</title>
+<meta name="description" content="Rickshaw Rush is a fast one-thumb endless runner. Dodge trucks, grab chai coins, chain combos and beat your high score. Plays on phone and desktop.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:type" content="website"><meta property="og:title" content="Rickshaw Rush: Endless Road Game">
+<meta property="og:description" content="Swipe, dodge, collect chai coins. How far can you go?">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/o.css">
+<link rel="stylesheet" href="game.css">
+</head>
+<body data-title="Rickshaw Rush" style="--pa:#ffb02e">
+<header id="o-top"></header>
+<main id="main" class="gm-page">
+  <div class="gm-wrap">
+    <div class="gm-stage" id="stage">
+      <canvas id="cv" aria-label="Rickshaw Rush game board" role="img"></canvas>
+      <div class="gm-hud no-print">
+        <button class="o-ico" id="pauseBtn" type="button" aria-label="Pause" hidden>&#10074;&#10074;</button>
+        <button class="o-ico" id="sndBtn" type="button" aria-label="Sound on" aria-pressed="true">&#128266;</button>
+      </div>
+
+      <div class="gm-ov" id="ovStart">
+        <div class="gm-panel">
+          <span class="o-k">Endless runner</span>
+          <h1 class="gm-title">Rickshaw <em>Rush</em></h1>
+          <p>Dodge trucks and cones. Grab chai coins. Chain them for a bigger multiplier. One crash and it's over.</p>
+          <button class="o-btn fill gm-play" id="playBtn" type="button">Play</button>
+          <ul class="gm-how"><li><b>Phone:</b> swipe or tap left / right side</li><li><b>Keyboard:</b> &larr; &rarr; or A / D, P = pause, M = mute</li></ul>
+          <div class="gm-best">Best: <b id="bestStart">0</b></div>
+          <button class="o-btn sm" id="lbBtn" type="button">High scores</button>
+        </div>
+      </div>
+      <div class="gm-ov" id="ovPause" hidden>
+        <div class="gm-panel"><h2 class="o-h2">Paused</h2><button class="o-btn fill" id="resumeBtn" type="button">Resume</button><button class="o-btn sm" id="quitBtn" type="button">Quit to menu</button></div>
+      </div>
+      <div class="gm-ov" id="ovOver" hidden>
+        <div class="gm-panel">
+          <span class="o-k" id="newBest">Game over</span>
+          <div class="gm-score o-num" id="finalScore">0</div>
+          <div class="gm-stats"><span><b id="fDist">0</b> m</span><span><b id="fCoins">0</b> coins</span><span><b id="fMult">x1</b> best combo</span></div>
+          <form id="nameForm" class="gm-name"><label class="o-sr" for="nm">Your name for the leaderboard</label><input class="o-in" id="nm" maxlength="14" placeholder="Your name" autocomplete="nickname"><button class="o-btn sm fill" type="submit">Save score</button></form>
+          <div class="o-chips" style="justify-content:center"><button class="o-btn fill" id="againBtn" type="button">Play again</button><button class="o-btn" id="shareBtn" type="button">Share score card</button></div>
+        </div>
+      </div>
+      <div class="gm-ov" id="ovLb" hidden>
+        <div class="gm-panel"><h2 class="o-h2">High <em>scores</em></h2><ol id="lbList" class="gm-lb"></ol><p class="gm-note">Saved on this device only.</p><button class="o-btn" id="lbClose" type="button">Back</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="o-w gm-below">
+    <div class="o-grid o-g3">
+      <div class="o-card flat"><h3 class="o-h3">Tips</h3><p class="gm-note">Coins in a row raise your multiplier (x2 at 5 coins, up to x5). Miss for 6 seconds and it resets. The blue bubble blocks one crash.</p></div>
+      <div class="o-card flat"><h3 class="o-h3">Difficulty</h3><p class="gm-note">Speed rises every second, but the gap between obstacle rows stays fair: there is always one open lane.</p></div>
+      <div class="o-card flat"><h3 class="o-h3">Credits</h3><p class="gm-note">Original game and artwork drawn in code. Sound effects are generated live in your browser. No images or audio files are used.</p></div>
+    </div>
+  </div>
+</main>
+<footer id="o-foot"></footer>
+<script src="../assets/o.js" data-root="../../"></script>
+<script src="game.js"></script>
+</body>
+</html>
